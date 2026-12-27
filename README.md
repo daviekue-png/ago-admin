@@ -1,7 +1,14 @@
-# AGO Admin Web
+# AGO Admin Web — build public
 
-Build web genere depuis le depot prive tontine-d-or-source (application
-`ago_admin/`). Ne pas modifier ici : reconstruire depuis la source.
+Poste de travail du bureau et des agents, publié à :
 
-La console publiee remplace l'ancienne interface AGO Super Admin et conserve
-l'espace Super Admin (validation des demandes de compte, journal des decisions).
+https://daviekue-png.github.io/ago-admin/
+
+Ce dépôt ne contient aucun code source : uniquement le build Flutter Web généré
+depuis le dossier source `ago_admin/`.
+
+- Branche : `gh-pages`
+- Commande de build : `flutter build web --release --no-pub --base-href /ago-admin/`
+- La console Super Admin est publiée séparément sur
+  https://daviekue-png.github.io/ago-super-admin/ (dépôt
+  `daviekue-png/ago-super-admin`).
